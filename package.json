@@ -1,0 +1,5 @@
+{
+  "name": "jaraj",
+  "version": "0.1.0",
+  "description": "jaraj: compact json utility for ndjson lint (typescript)"
+}
